@@ -37,3 +37,5 @@ Access application at http://localhost:5173.
 MIT License
 
 <!-- Setup steps -->
+
+<!-- API endpoints -->
